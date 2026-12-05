@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS AI",
+  "description": "An advanced Bengali AI Personal Assistant combining intelligent assistance, real-time feminine Bengali voice conversation, Google Search grounding, reminders, and an affectionate romantic personality.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
